@@ -12,11 +12,10 @@
     "ghcr.io/devcontainers/features/terraform:1": {},
     "ghcr.io/devcontainers/features/aws-cli:1": {}
   },
-  "postCreateCommand": "curl -fL https://github.com | gzip -d > cs && chmod +x cs && ./cs setup -y && rm cs",
   "customizations": {
     "vscode": {
       "extensions": [
-        "scalameta.metals",
+        "fwcd.kotlin",
         "Vue.volar",
         "hashicorp.terraform"
       ]

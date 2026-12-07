@@ -1,0 +1,5 @@
+*.zip
+gradle-8.10.2/
+.gradle/
+build/
+node_modules/
