@@ -4,9 +4,10 @@
   "features": {
     "ghcr.io/devcontainers/features/java:1": {
       "version": "21",
-      "installGradle": false
+      "installGradle": false,
+      "installMaven": false,
+      "installSbt": true
     },
-    "ghcr.io/devcontainers-contrib/features/sbt:2": {},
     "ghcr.io/devcontainers/features/node:1": {
       "version": "20"
     },
