@@ -1,0 +1,26 @@
+{
+  "name": "FinTrack Cloud Env",
+  "image": "https://microsoft.com",
+  "features": {
+    "ghcr.io/devcontainers/features/java:1": {
+      "version": "21",
+      "installGradle": false
+    },
+    "ghcr.io/devcontainers-contrib/features/sbt:2": {},
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "20"
+    },
+    "ghcr.io/devcontainers/features/terraform:1": {},
+    "ghcr.io/devcontainers/features/aws-cli:1": {},
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "scalameta.metals",
+        "Vue.volar",
+        "hashicorp.terraform"
+      ]
+    }
+  }
+}
