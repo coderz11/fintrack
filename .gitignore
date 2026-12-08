@@ -7,3 +7,8 @@ node_modules/
 .gradle/
 build/
 !gradle/wrapper/gradle-wrapper.jar
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
