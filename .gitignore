@@ -3,3 +3,7 @@ gradle-8.10.2/
 .gradle/
 build/
 node_modules/
+# Gradle / Kotlin
+.gradle/
+build/
+!gradle/wrapper/gradle-wrapper.jar

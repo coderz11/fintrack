@@ -38,7 +38,7 @@ fun main() {
         }
         routing {
             get("/api/health") {
-                call.respond(mapOf("status" -> "OK", "service" -> "FinTrack Kotlin API"))
+                call.respond(mapOf("status" to "OK", "service" to "FinTrack Kotlin API"))
             }
             get("/api/portfolio/summary") {
                 val rawAssets = listOf(
