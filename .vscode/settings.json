@@ -1,3 +1,19 @@
 {
     "aws.telemetry": false
+    // Java / Gradle の起動時自動読み込みを無効化（これが一番重い原因です）
+  "java.import.gradle.enabled": false,
+  "java.autobuild.enabled": false,
+  
+  // Kotlin 言語サーバーの自動起動を抑制
+  "kotlin.languageServer.enabled": false,
+
+  // ファイル監視の対象から重いフォルダを除外してメモリを節約
+  "files.watcherExclude": {
+    "**/.git/objects/**": true,
+    "**/.git/subtree-cache/**": true,
+    "**/node_modules/**": true,
+    "**/.terraform/**": true,
+    "**/build/**": true,
+    "**/.gradle/**": true
+  }
 }
